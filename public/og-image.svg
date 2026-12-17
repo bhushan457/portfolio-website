@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#0A1024" />
+      <stop offset="100%" stop-color="#111A36" />
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 140) rotate(35) scale(460 320)">
+      <stop stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 490) rotate(25) scale(460 340)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="textGrad" x1="80" y1="220" x2="720" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="60%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#cyanGlow)" />
+  <rect width="1200" height="630" fill="url(#violetGlow)" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" stroke="#334155" stroke-opacity="0.55" stroke-width="2" />
+  <text x="96" y="148" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="3">
+    PORTFOLIO • VJTI MUMBAI
+  </text>
+  <text x="96" y="255" fill="url(#textGrad)" font-family="system-ui, sans-serif" font-size="68" font-weight="800">
+    Bhushan Dilip Sonawane
+  </text>
+  <text x="96" y="325" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="30" font-weight="500">
+    M.Tech Computer Engineering (SE) @ VJTI • B.E. Computer Engineering (2025)
+  </text>
+  <rect x="96" y="390" width="230" height="48" rx="24" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" />
+  <text x="128" y="421" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Full-Stack Developer</text>
+  <rect x="346" y="390" width="245" height="48" rx="24" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.45" />
+  <text x="378" y="421" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="20" font-weight="600">AI &amp; GenAI Engineer</text>
+  <rect x="611" y="390" width="225" height="48" rx="24" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" />
+  <text x="646" y="421" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Python Developer</text>
+  <text x="96" y="520" fill="#94A3B8" font-family="monospace" font-size="22">
+    Python • React.js • Node.js • LangGraph • RAG • PostgreSQL • Docker • Power BI
+  </text>
+</svg>

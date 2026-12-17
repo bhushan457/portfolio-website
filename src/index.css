@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply font-sans antialiased selection:bg-cyan-500/25 selection:text-cyan-900 dark:selection:text-cyan-200;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply rounded-2xl border border-slate-200/90 bg-white/85 backdrop-blur-md shadow-sm transition-all duration-300 dark:border-slate-800/80 dark:bg-navy-900/75 dark:shadow-bento;
+  }
+
+  .bento-card-interactive {
+    @apply bento-card hover:border-cyan-500/40 hover:shadow-md dark:hover:border-cyan-400/40 dark:hover:shadow-bento-hover;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-500 via-sky-400 to-violet-500 bg-clip-text text-transparent dark:from-cyan-300 dark:via-cyan-400 dark:to-violet-400;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50 dark:focus-visible:ring-offset-navy-950;
+  }
+}

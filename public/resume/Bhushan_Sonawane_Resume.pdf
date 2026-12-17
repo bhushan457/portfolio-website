@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2010 >>
+stream
+BT
+/F1 9.5 Tf
+40 760 Td
+15 TL
+/F1 15 Tf
+(BHUSHAN DILIP SONAWANE) Tj
+T*
+/F1 9.5 Tf
+(M.Tech Computer Engineering \(Software Engineering\) - VJTI Mumbai) Tj
+T*
+(Phone: +91-8767964693 | bhushansonawane259@gmail.com | bdsonawane_m25@ce.vjti.ac.in) Tj
+T*
+(--------------------------------------------------------------------------------------) Tj
+T*
+(EDUCATION) Tj
+T*
+(- Veermata Jijabai Technological Institute \(VJTI\) | M.Tech Computer Eng. \(SE\) | 2025-2027 | CGPA: 7.23) Tj
+T*
+(- Sandip Institute of Technology and Research Centre, Nashik | B.E. Comp. Eng. | 2021-2025 | CGPA: 7.68) Tj
+T*
+() Tj
+T*
+(TECHNICAL SKILLS) Tj
+T*
+(- Languages: Python, SQL, JavaScript, Java, HTML, CSS) Tj
+T*
+(- Frameworks & Libraries: React.js, Node.js, Bootstrap, Vite, LangGraph, LangChain) Tj
+T*
+(- Technologies: ML, Generative AI, RAG, LLMs, Vector DBs, Semantic Search, AI Agents, MCP) Tj
+T*
+(- AI/ML Libraries: Pandas, NumPy, Matplotlib, PyTorch, Seaborn) Tj
+T*
+(- Databases: PostgreSQL, MySQL, MongoDB, Firebase) Tj
+T*
+(- Tools & Platforms: Git, GitHub, Figma, Streamlit, DevOps, Power BI, Vercel, Docker, VS Code) Tj
+T*
+() Tj
+T*
+(PERSONAL PROJECTS) Tj
+T*
+(1. Multi-Agent Travel Planning System using LangGraph & MCP) Tj
+T*
+(   Stack: Python, LangGraph, LangChain, Groq, MCP, PostgreSQL, Tavily, AviationStack, OpenWeatherMap, Streamlit) Tj
+T*
+(2. AI Resume Assistant using Retrieval-Augmented Generation \(RAG\)) Tj
+T*
+(   Stack: Python, LangChain, FAISS, Ollama, Qwen 2.5, Nomic Embed, Streamlit) Tj
+T*
+(3. Full-Stack Job Portal Web Application - HireHub) Tj
+T*
+(   Stack: React.js, Node.js, Express.js, MongoDB) Tj
+T*
+(4. Full-Stack E-Commerce Web Application - ShopSphere) Tj
+T*
+(   Responsive storefront, shopping cart, authentication, and admin product/order handling) Tj
+T*
+(5. Ecommerce Sales Dashboard - Power BI) Tj
+T*
+(   Stack: Power BI, Data Visualization) Tj
+T*
+() Tj
+T*
+(CERTIFICATIONS) Tj
+T*
+(- Certificate of Completion in React.js - KnowledgeGate) Tj
+T*
+(- Python & Data Science Essentials Bootcamp) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002303 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2373
+%%EOF

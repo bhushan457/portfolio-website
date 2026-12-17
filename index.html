@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bhushan Dilip Sonawane | Software Engineer &amp; Generative AI Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Bhushan Dilip Sonawane — M.Tech Computer Engineering (Software Engineering) student at VJTI Mumbai and B.E. Computer Engineering graduate (2025). Building full-stack MERN apps, multi-agent LangGraph systems, local RAG assistants, and Power BI analytics."
+    />
+    <meta
+      name="keywords"
+      content="Bhushan Dilip Sonawane, Bhushan Sonawane, VJTI Mumbai, M.Tech Software Engineering, Software Developer, Full Stack Developer, Python Developer, AI Engineer, Generative AI, LangGraph, RAG, React, MongoDB"
+    />
+    <meta name="author" content="Bhushan Dilip Sonawane" />
+    <meta name="theme-color" content="#050814" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bhushan Dilip Sonawane | Software Engineer &amp; Generative AI Developer" />
+    <meta
+      property="og:description"
+      content="M.Tech Software Engineering student at VJTI Mumbai &amp; B.E. Computer Engineering (2025). Explore Multi-Agent LangGraph Travel Planner, Local RAG Resume Assistant, HireHub, ShopSphere, and Power BI Sales Dashboard."
+    />
+    <meta property="og:image" content="%BASE_URL%og-image.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bhushan Dilip Sonawane | Software Engineer &amp; Generative AI Developer" />
+    <meta
+      name="twitter:description"
+      content="M.Tech Software Engineering student at VJTI Mumbai &amp; B.E. Computer Engineering (2025). Full-Stack, Python &amp; Generative AI Portfolio."
+    />
+    <meta name="twitter:image" content="%BASE_URL%og-image.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('bs-portfolio-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else if (saved === 'dark') {
+            root.classList.add('dark');
+          } else {
+            // Default to dark navy premium aesthetic on first visit
+            root.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data for Search & Technical Recruiters -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bhushan Dilip Sonawane",
+        "jobTitle": "Software Developer & Generative AI Engineer",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Veermata Jijabai Technological Institute (VJTI), Mumbai"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Sandip Institute of Technology and Research Centre, Nashik"
+          }
+        ],
+        "knowsAbout": [
+          "Python",
+          "Java",
+          "JavaScript",
+          "SQL",
+          "React.js",
+          "Node.js",
+          "LangChain",
+          "LangGraph",
+          "RAG",
+          "Generative AI",
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Firebase",
+          "Docker",
+          "Power BI"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-navy-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
