@@ -94,7 +94,8 @@ npm run preview
 
 ## GitHub Pages Deployment
 
-1. Create a GitHub repository named `bhushan-sonawane-portfolio`.
-2. Push your code to the `main` branch.
-3. In GitHub: **Settings → Pages → Build and deployment → Source → GitHub Actions**.
-4. Every push to `main` automatically runs typechecks, tests, builds `dist/`, and publishes to `https://<your-github-username>.github.io/bhushan-sonawane-portfolio/`.
+This project is deployed from the `main` branch of [`bhushan457/portfolio-website`](https://github.com/bhushan457/portfolio-website).
+
+- **Live site:** https://bhushan457.github.io/portfolio-website/
+- **Deployment:** GitHub Actions runs the typecheck, tests, and production build, then publishes `dist/` to GitHub Pages on every push to `main`.
+- **Pages source:** In the repository settings, **Settings → Pages → Build and deployment → Source** should be set to **GitHub Actions**.
