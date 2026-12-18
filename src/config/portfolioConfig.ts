@@ -3,12 +3,12 @@ import type { PortfolioConfig } from '../types/portfolio';
 /**
  * CENTRALIZED PORTFOLIO CONFIGURATION
  * -------------------------------------------------------------------------
- * Populated directly from Bhushan Dilip Sonawane's resume.
+ * Populated directly from Bhushan Sonawane's resume.
  * Only projects, education, skills, and certifications from the resume are shown.
  */
 export const portfolioConfig: PortfolioConfig = {
   personal: {
-    name: 'Bhushan Dilip Sonawane',
+    name: 'Bhushan Sonawane',
     initials: 'BS',
     headline: 'Software Engineer & Generative AI Developer',
     subheadline:
@@ -22,7 +22,7 @@ export const portfolioConfig: PortfolioConfig = {
       'Generative AI Engineer',
     ],
     aboutParagraphs: [
-      'I am Bhushan Dilip Sonawane, pursuing an M.Tech in Computer Engineering (Software Engineering) at Veermata Jijabai Technological Institute (VJTI), Mumbai (2025 – 2027), after completing my Bachelor of Computer Engineering from Sandip Institute of Technology and Research Centre, Nashik (2021 – 2025).',
+      'I am Bhushan Sonawane, pursuing an M.Tech in Computer Engineering (Software Engineering) at Veermata Jijabai Technological Institute (VJTI), Mumbai (2025 – 2027), after completing my Bachelor of Computer Engineering from Sandip Institute of Technology and Research Centre, Nashik (2021 – 2025).',
       'My technical work combines full-stack web development (React.js, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, Firebase) with Generative AI engineering—building multi-agent workflows with LangGraph, LangChain, Groq, and Model Context Protocol (MCP), as well as local Retrieval-Augmented Generation (RAG) assistants using FAISS, Nomic Embed, Qwen 2.5, and Ollama.',
       'I also work across Python data analysis and visualization tools including Pandas, NumPy, PyTorch, Matplotlib, Seaborn, Streamlit, and Power BI, alongside Git, Docker, and Vercel.',
     ],
@@ -333,7 +333,7 @@ export const portfolioConfig: PortfolioConfig = {
     fileName: 'Bhushan_Sonawane_Resume.pdf',
     isTemplatePlaceholder: false,
     lastUpdatedNote:
-      'Synced with Bhushan Dilip Sonawane resume (VJTI M.Tech Software Engineering).',
+      'Synced with Bhushan Sonawane resume (VJTI M.Tech Software Engineering).',
   },
 
   contact: {

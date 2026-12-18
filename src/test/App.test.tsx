@@ -2,7 +2,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import App from '../App';
 
-describe('Bhushan Dilip Sonawane Portfolio', () => {
+describe('Bhushan Sonawane Portfolio', () => {
   beforeEach(() => {
     window.localStorage.clear();
     document.documentElement.classList.add('dark');
@@ -12,8 +12,9 @@ describe('Bhushan Dilip Sonawane Portfolio', () => {
     render(<App />);
 
     expect(
-      screen.getByRole('heading', { level: 1, name: /Bhushan Dilip Sonawane/i })
+      screen.getByRole('heading', { level: 1, name: /^Bhushan Sonawane/i })
     ).toBeInTheDocument();
+    expect(screen.queryByText(/Dilip/i)).not.toBeInTheDocument();
     expect(screen.getAllByText(/Veermata Jijabai Technological Institute/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Sandip Institute of Technology and Research Centre/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/CGPA: 7\.23/i).length).toBeGreaterThan(0);
