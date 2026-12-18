@@ -121,6 +121,9 @@ describe('Bhushan Dilip Sonawane Portfolio', () => {
   it('validates contact form and triggers mailto fallback on valid submission', () => {
     render(<App />);
 
+    expect(screen.getByText('bhushansonawane259@gmail.com')).toBeInTheDocument();
+    expect(screen.queryByText(/bdsonawane_m25@ce\.vjti\.ac\.in/i)).not.toBeInTheDocument();
+
     fireEvent.click(screen.getByRole('button', { name: /Send Message/i }));
     expect(screen.getByText(/Please enter your name/i)).toBeInTheDocument();
 

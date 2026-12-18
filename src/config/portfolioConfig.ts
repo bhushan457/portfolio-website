@@ -51,7 +51,6 @@ export const portfolioConfig: PortfolioConfig = {
     // Paste your exact LinkedIn profile URL when ready (hidden automatically while empty)
     linkedinUrl: '',
     email: 'bhushansonawane259@gmail.com',
-    secondaryEmail: 'bdsonawane_m25@ce.vjti.ac.in',
     phone: '+91-8767964693',
     location: 'Mumbai, Maharashtra, India',
   },
